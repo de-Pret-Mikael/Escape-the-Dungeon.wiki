@@ -1,5 +1,5 @@
 ## UML
- 
+[[https://github.com/de-Pret-Mikael/Escape-the-Dungeon/blob/wiki/Wiki/uml.jpg]]
  
 Labyrinthe : labyrinthe est composé de 4 variables interne, height qui est la hauteur du labyrinthe en cas, width est la largeur du labyrinthe en case, labi est une liste qui sera composé de toute les cellules, wall est une liste qui sera vide à la fin elle est juste là pour créer le labyrinthe aléatoirement.
 Cell : cell est composé de 7 variables interne, id qui est l’id de la cellule, Y est la position de y de la cellule, X qui est la position x de la cellule, hero dit si le hero est dans la cellule ou non, wall dis si la cellule est un mur ou non, numb contient le numéro de la cellule (utiliser pour la génération du labyrinthe)
