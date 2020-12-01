@@ -42,22 +42,22 @@ Ce programme doit répondre à certain critère.
 - Être écrit en langages python
 - Être correctement structuré
 - Déplacement (droite,gauche.bas.haut)
-- de récuperer des items
-- contre des mobs 
-- labyrinthe a psr étage
-- labyrinthe cacher si pas explore 
-- différent héro avec des pouvoirs différents
-- enregistre score
-- plusieurs vie
-- sauvegarde
-- trouver clef pour ouvrir porte
-- score 
-- choisir taille laby
-- base de donnée
-- menu(choix hero, taille laby)
-- interface graphique
-- timer
-- possibilité de keybinding
+- possibilité de récupérer des items
+- possibilité ce battre contre des mobs 
+- le labyrinthe aura plusieurs étages
+- le labyrinthe sera cacher si non exploré 
+- possibilité d'utiliser différent héro avec des pouvoirs différents
+- possibilité d'avoir un score 
+- possibilité d'enregistre les scores
+- possibilité d'avoir plusieurs vie
+- possibilité de sauvegarder
+- besoin de trouver une ou plusieurs clef pour ouvrir la porte
+- possibilité de choisir la taille de labyrinthe
+- une base de donnée
+- un menu(choix hero, taille laby)
+- une interface graphique
+- un timer
+- possibilité de key binding
 
 ### Contraintes
 L’application doit être codée en python. De plus, elle doit pouvoir être entièrement jouable en console.
