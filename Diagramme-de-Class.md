@@ -1,5 +1,5 @@
 ## UML
-[[https://github.com/de-Pret-Mikael/Escape-the-Dungeon/blob/main/wiki/uml.png]]
+[[https://github.com/de-Pret-Mikael/Escape-the-Dungeon/blob/main/wiki/uml.PNG]]
  
 Labyrinthe : labyrinthe est composé de 4 variables interne, height qui est la hauteur du labyrinthe en cas, width est la largeur du labyrinthe en case, labi est une liste qui sera composé de toute les cellules, wall est une liste qui sera vide à la fin elle est juste là pour créer le labyrinthe aléatoirement.
 
