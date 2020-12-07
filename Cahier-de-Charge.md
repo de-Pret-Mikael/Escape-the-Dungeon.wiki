@@ -40,24 +40,20 @@ Il est demandé de créer un jeu où il application qui peut entièrement être 
 Ce programme doit répondre à certain critère.
 - Être jouable en console
 - Être écrit en langages python
-- Être correctement structuré
-- Déplacement (droite,gauche.bas.haut)
-- possibilité de récupérer des items
-- possibilité ce battre contre des mobs 
-- le labyrinthe aura plusieurs étages
-- le labyrinthe sera cacher si non exploré 
-- possibilité d'utiliser différent héro avec des pouvoirs différents
-- possibilité d'avoir un score 
-- possibilité d'enregistre les scores
-- possibilité d'avoir plusieurs vie
-- possibilité de sauvegarder
-- besoin de trouver une ou plusieurs clef pour ouvrir la porte
-- possibilité de choisir la taille de labyrinthe
-- une base de donnée
-- un menu(choix hero, taille laby)
-- une interface graphique
-- un timer
-- possibilité de key binding
+- Déplacement (droite, gauche, bas, haut)
+- Un nombre d’item peuvent être récupéré dans le donjon ils seront placés de manière aléatoire
+- Un nombre de monstre aléatoire seront placés aléatoirement dans le donjon
+- labyrinthe aura plusieurs étages
+- Le labyrinthe sera cacher par un brouillard, l’utilisateur verra à trois cases devant lui
+- possibilité d’utilisé différent héro avec des pouvoirs différents
+- possibilité d’enregistre le score final
+- Le joueur commence avec un nombre fix de vie
+- La partie se sauvegarde à chaque nouvel étage
+- Besoin de trouver une ou plusieurs clefs pour ouvrir la porte
+- L’utilisateur choisis la difficulté du donjon (correspond à une taille et un nombre de monstres)
+- Il y aura une interface graphique et une interface console (l’utilisateur pourra choisir la qu’elle il veut utiliser)
+- Un fichier texte reprendra le key binding, l’utilisateur pourra changer se fichier pour mettre les touches comme il le souhaite
+
 
 ### Contraintes
 L’application doit être codée en python. De plus, elle doit pouvoir être entièrement jouable en console.
